@@ -2,6 +2,12 @@
 
 All notable changes to the Peek MBG engine (`lib/`) and designer.
 
+## Unreleased
+
+- `package.json` lists the licence as `GPL-3.0-or-later`, the licence the package is
+  distributed under. The commercial option is unchanged and described in `LICENSING.md`
+  and in each source file's SPDX header.
+
 ## 0.2.1 — 2026-12-02
 
 - **Licence:** now dual-licensed under **GPL-3.0-or-later** or a commercial licence from
