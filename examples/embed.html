@@ -1,0 +1,34 @@
+<!doctype html>
+<!-- Peek MBG Designer. Copyright (c) 2026 Daan Suijkerbuijk / Audiopeek.
+     SPDX-License-Identifier: GPL-3.0-or-later OR LicenseRef-Peek-MBG-Commercial
+     Dual-licensed, with additional GPL terms (attribution, names). See LICENSING.md. -->
+<!-- Minimal integration example: a full-screen background that cycles through presets. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Peek MBG Embed</title>
+  <style>
+    :root { color-scheme: dark; }
+    html, body { margin: 0; height: 100%; background: #000; overflow: hidden; font-family: system-ui, sans-serif; }
+    #bg { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; }
+    .lyrics { position: fixed; inset: 0; display: grid; place-items: center; text-align: center;
+      color: #fff; font-size: clamp(24px, 5vw, 64px); font-weight: 700; text-shadow: 0 2px 20px rgba(0,0,0,.5); padding: 16px; }
+  </style>
+</head>
+<body>
+  <canvas id="bg"></canvas>
+  <div class="lyrics">Example lyric line<br>over a live background</div>
+  <script type="module">
+    import { mount, PRESETS, CREDIT } from '../lib/index.js';
+
+    // CREDIT goes in Orbit's operator interface (licence 3b), not on this audience view.
+    console.info(CREDIT);
+    const player = mount(document.getElementById('bg'), PRESETS[0].state);
+
+    // Click to step through the presets.
+    let i = 0;
+    addEventListener('click', () => { i = (i + 1) % PRESETS.length; player.setDesign(PRESETS[i].state); });
+  </script>
+</body>
+</html>

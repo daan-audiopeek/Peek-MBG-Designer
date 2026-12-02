@@ -1,0 +1,12 @@
+# Used by both Cloudflare Pages and Netlify.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+# Always check for a newer version (cheap 304 when unchanged), so HTML, CSS and
+# scripts from different deploys are never mixed.
+/js/*
+  Cache-Control: no-cache
+/lib/*
+  Cache-Control: no-cache
+/css/*
+  Cache-Control: no-cache

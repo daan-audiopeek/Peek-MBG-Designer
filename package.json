@@ -1,0 +1,24 @@
+{
+  "name": "@audiopeek/peek-mbg",
+  "version": "0.2.1",
+  "description": "Seamless looping background engine and designer (WebGL2).",
+  "author": "Daan Suijkerbuijk / Audiopeek <daan@audiopeek.nl>",
+  "license": "(GPL-3.0-or-later OR LicenseRef-Peek-MBG-Commercial)",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./lib/index.js"
+  },
+  "files": [
+    "lib",
+    "LICENSE",
+    "LICENSING.md",
+    "THIRD_PARTY_NOTICES.md",
+    "CHANGELOG.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/daan-audiopeek/peek-mbg-designer.git"
+  },
+  "homepage": "https://github.com/daan-audiopeek/peek-mbg-designer"
+}
