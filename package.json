@@ -3,7 +3,7 @@
   "version": "0.2.1",
   "description": "Seamless looping background engine and designer (WebGL2).",
   "author": "Daan Suijkerbuijk / Audiopeek <daan@audiopeek.nl>",
-  "license": "(GPL-3.0-or-later OR LicenseRef-Peek-MBG-Commercial)",
+  "license": "GPL-3.0-or-later",
   "private": true,
   "type": "module",
   "exports": {
